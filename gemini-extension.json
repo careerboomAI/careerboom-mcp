@@ -1,0 +1,10 @@
+{
+  "name": "careerboom",
+  "version": "1.0.0",
+  "description": "CareerBoom job search workspace: search jobs, tailor ATS resumes and cover letters, track applications, and Auto Apply.",
+  "mcpServers": {
+    "careerboom": {
+      "httpUrl": "https://mcp.careerboom.ai"
+    }
+  }
+}
