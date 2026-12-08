@@ -1,0 +1,38 @@
+{
+  "identifier": "careerboom-mcp",
+  "name": "CareerBoom",
+  "version": "1.0.0",
+  "author": "CareerBoom",
+  "authorUrl": "https://github.com/careerboomAI",
+  "category": "productivity",
+  "cloudEndpoint": "https://mcp.careerboom.ai",
+  "homepage": "https://careerboom.ai/en/us/features/mcp-connect",
+  "icon": "https://careerboom.ai/images/logo/logo-1024.png",
+  "description": "AI job search workspace over MCP: search jobs, tailor ATS resumes and cover letters, track applications and interviews, manage your job mailbox, and run Auto Apply.",
+  "tags": [
+    "job-search",
+    "career",
+    "resume",
+    "cover-letter",
+    "auto-apply",
+    "productivity",
+    "remote-mcp",
+    "oauth"
+  ],
+  "localizations": [
+    {
+      "locale": "zh-CN",
+      "name": "CareerBoom 求职助手",
+      "description": "基于 MCP 的 AI 求职工作台：搜索职位、定制 ATS 简历与求职信、追踪投递进度与面试日程、管理专属求职邮箱并运行自动投递。",
+      "tags": [
+        "求职",
+        "简历",
+        "求职信",
+        "自动投递",
+        "效率工具",
+        "远程MCP",
+        "OAuth"
+      ]
+    }
+  ]
+}
